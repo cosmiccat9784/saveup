@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaveUp (Web Demo)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>SaveUp</h1>
+        <button id="newProjectBtn" class="btn btn-primary">+ New</button>
+      </div>
+
+      <div id="projectList" class="project-list"></div>
+      <p id="projectEmpty" class="muted">No projects yet. Create one.</p>
+    </aside>
+
+    <main class="detail" id="detail"></main>
+  </div>
+
+  <dialog id="projectModal">
+    <form id="projectForm" method="dialog" class="modal-form">
+      <h2 id="projectModalTitle">New Project</h2>
+
+      <label>
+        Project name
+        <input id="projectNameInput" type="text" maxlength="60" required />
+      </label>
+
+      <label>
+        Target amount
+        <input id="projectTargetInput" type="number" min="0.01" step="0.01" required />
+      </label>
+
+      <menu>
+        <button value="cancel" class="btn">Cancel</button>
+        <button id="projectSaveBtn" value="default" class="btn btn-primary">Save</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <dialog id="moneyModal">
+    <form id="moneyForm" method="dialog" class="modal-form">
+      <h2>Add Money</h2>
+
+      <label>
+        Amount
+        <input id="moneyAmountInput" type="number" min="0.01" step="0.01" required />
+      </label>
+
+      <menu>
+        <button value="cancel" class="btn">Cancel</button>
+        <button value="default" class="btn btn-primary">Add</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>

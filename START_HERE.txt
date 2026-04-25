@@ -1,0 +1,9 @@
+SaveUp is ready in two versions:
+
+1) iPhone source pack (SwiftUI):
+   /home/ar101ra/Desktop/Coding/SaveUp/iOS-Sources
+
+2) Ubuntu web demo:
+   /home/ar101ra/Desktop/Coding/SaveUp/web/index.html
+
+See /home/ar101ra/Desktop/Coding/SaveUp/README.md for details.
