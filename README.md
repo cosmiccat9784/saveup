@@ -3,7 +3,7 @@
 SaveUp is a savings-goal app concept with two implementations in this repository:
 
 1. **iPhone app source (SwiftUI)** for Xcode/macOS
-2. **Web demo** that runs immediately on Ubuntu in a browser
+2. **Web demo** that runs immediately on any OS in a browser
 
 The goal is to keep the same core flow across both versions:
 
